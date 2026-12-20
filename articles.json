@@ -1,5 +1,12 @@
 [
  {
+  "slug": "intellect-4-2026",
+  "date": 20,
+  "title": "INTELLECT-4 in 2026: Free 284B Open AI Agent at $0.10/M - Price, Benchmarks and How to Run It",
+  "desc": "INTELLECT-4 in 2026 explained: Prime Intellect's free MIT 284B agent model, 13B active, 1M context, $0.10 API price, benchmarks and how US developers run it.",
+  "words": 3603
+ },
+ {
   "slug": "nemotron-cascade-3-2026",
   "date": 20,
   "title": "Nemotron Cascade-3 in 2026: NVIDIA's Free 30B Coding Agent Model - Specs, Benchmarks and How to Run It",
@@ -353,7 +360,7 @@
   "slug": "best-ai-image-generator-2026",
   "date": 2,
   "title": "Best AI Image Generator in 2026: Midjourney vs DALL-E vs ChatGPT Image Generation - Free & Paid Compared",
-  "desc": "Best AI image generator 2026: Midjourney vs DALL-E vs ChatGPT image generation vs Flux vs ComfyUI — free and paid plans compared.",
+  "desc": "Best AI image generator 2026: Midjourney vs DALL-E vs ChatGPT image generation vs Flux vs ComfyUI \u2014 free and paid plans compared.",
   "words": 6189
  },
  {
@@ -373,7 +380,7 @@
  {
   "slug": "best-ai-writing-assistant-2026",
   "date": 2,
-  "title": "Best AI Writing Assistant in 2026 (ChatGPT vs Claude vs Jasper vs Copy.ai) — Compared",
+  "title": "Best AI Writing Assistant in 2026 (ChatGPT vs Claude vs Jasper vs Copy.ai) \u2014 Compared",
   "desc": "",
   "words": 4401
  },
